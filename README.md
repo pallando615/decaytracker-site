@@ -25,11 +25,13 @@ Settings → Pages → Source: **Deploy from a branch**, branch `main`, folder `
 
 ## Before submitting to the App Store
 
-- [ ] Add a governing-law clause to `terms.html` once the jurisdiction is
-      confirmed. It is deliberately omitted rather than guessed.
-- [ ] Decide whether to publish a direct contact address. Both pages currently
-      route enquiries to the App Store listing's support channel, which is valid
-      but indirect.
+- [x] Governing law: Croatia, with EU consumer protections preserved.
+- [x] Contact address: `info@asend.hr`.
 - [ ] Have the terms reviewed by someone qualified. They were drafted as a
       starting point, not as legal advice — the safety disclaimer in particular
       matters for an app that comments on brake pads and protective equipment.
+
+## Keeping these in sync
+
+The app links to these pages from Settings, via `SupportLinks` in
+`ViewsSettingsView.swift`. Changing a filename here means changing it there too.
